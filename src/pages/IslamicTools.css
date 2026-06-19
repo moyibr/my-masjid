@@ -1,0 +1,343 @@
+.islamic-tools-page {
+    min-height: 100vh;
+    padding: var(--spacing-xl) 0;
+    background: var(--background-secondary);
+}
+
+/* Tool Selector */
+.tool-selector {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.tool-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-lg);
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.tool-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.tool-btn.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* Tasbih */
+.tasbih-container,
+.quran-container,
+.qibla-container,
+.calendar-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.tasbih-card,
+.quran-card,
+.qibla-card,
+.calendar-card {
+    text-align: center;
+}
+
+.tasbih-counter {
+    margin: var(--spacing-2xl) 0;
+    cursor: pointer;
+    user-select: none;
+}
+
+.counter-display {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    border-radius: 50%;
+    box-shadow: var(--shadow-2xl);
+    transition: all var(--transition-base);
+}
+
+.tasbih-counter:active .counter-display {
+    transform: scale(0.95);
+}
+
+.counter-number {
+    font-size: 4rem;
+    font-weight: 700;
+    color: white;
+}
+
+.counter-target {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.tasbih-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-2xl);
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.target-controls {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.dhikr-suggestions h4 {
+    color: var(--primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.dhikr-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.dhikr-item {
+    padding: var(--spacing-md);
+    background: var(--emerald-50);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--primary);
+}
+
+[data-theme="dark"] .dhikr-item {
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.dhikr-item .arabic-text {
+    margin-bottom: var(--spacing-xs);
+}
+
+.dhikr-item p:last-child {
+    margin: 0;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Quran */
+.surah-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin: var(--spacing-xl) 0;
+}
+
+.surah-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+    cursor: pointer;
+    text-align: left;
+}
+
+.surah-item:hover {
+    background: var(--emerald-50);
+    border-color: var(--primary);
+    transform: translateX(4px);
+}
+
+[data-theme="dark"] .surah-item:hover {
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.surah-number {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+}
+
+.surah-info h4 {
+    margin: 0;
+    color: var(--text-primary);
+}
+
+/* Qibla */
+.compass-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--spacing-2xl) 0;
+}
+
+.compass-icon {
+    color: var(--primary);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* Calendar */
+.current-date-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-2xl);
+    background: linear-gradient(135deg, var(--emerald-50) 0%, var(--background) 100%);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+[data-theme="dark"] .current-date-display {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, var(--background-secondary) 100%);
+}
+
+.current-date-display svg {
+    color: var(--primary);
+}
+
+.date-info h3 {
+    margin: 0;
+    color: var(--primary);
+}
+
+.date-info p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.important-dates {
+    text-align: left;
+}
+
+.important-dates h4 {
+    color: var(--primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.dates-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.date-item {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-md);
+    background: var(--background-secondary);
+    border-radius: var(--radius-md);
+}
+
+.date-name {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.date-value {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Duas Section */
+.duas-section {
+    margin-top: var(--spacing-2xl);
+    padding-top: var(--spacing-2xl);
+    border-top: 2px solid var(--border);
+}
+
+.duas-section h2 {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    color: var(--primary);
+}
+
+.duas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.dua-card {
+    text-align: center;
+}
+
+.dua-card h4 {
+    color: var(--accent);
+    margin-bottom: var(--spacing-md);
+}
+
+.transliteration {
+    font-style: italic;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.translation {
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .counter-display {
+        width: 200px;
+        height: 200px;
+    }
+
+    .counter-number {
+        font-size: 3rem;
+    }
+
+    .tasbih-controls {
+        flex-direction: column;
+    }
+}
+
+/* Quran Features styling */
+.quran-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+    margin: var(--spacing-xl) 0;
+}
+
+.feature-item {
+    text-align: center;
+    padding: var(--spacing-lg);
+    background: var(--background-secondary);
+    border-radius: var(--radius-md);
+}
+
+.feature-item h4 {
+    margin: var(--spacing-md) 0 var(--spacing-sm) 0;
+    color: var(--text-primary);
+}
+
+.feature-item p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}

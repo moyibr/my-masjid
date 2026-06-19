@@ -1,0 +1,372 @@
+.quran-reader {
+    min-height: 100vh;
+    padding-bottom: var(--spacing-2xl);
+}
+
+/* Header */
+.quran-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-lg);
+    background: var(--surface);
+    border-bottom: 2px solid var(--border);
+    position: sticky;
+    top: 70px;
+    z-index: 100;
+}
+
+.quran-header h2 {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin: 0;
+    color: var(--primary);
+}
+
+.back-btn,
+.settings-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: transparent;
+    border: 2px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.back-btn:hover,
+.settings-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* Settings Panel */
+.settings-panel {
+    margin: var(--spacing-lg);
+    padding: var(--spacing-lg);
+}
+
+.settings-panel h4 {
+    color: var(--primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.setting-group {
+    margin-bottom: var(--spacing-md);
+}
+
+.setting-group label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+/* Search */
+.search-section {
+    padding: var(--spacing-lg);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: var(--radius-lg);
+}
+
+.search-bar:focus-within {
+    border-color: var(--primary);
+}
+
+/* Search Results */
+.search-results {
+    margin: 0 var(--spacing-lg) var(--spacing-lg);
+}
+
+.search-results h4 {
+    color: var(--primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.results-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.result-item {
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.result-item:hover {
+    border-color: var(--primary);
+    transform: translateX(4px);
+}
+
+.result-reference {
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.result-text {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Surah List */
+.surah-list {
+    padding: var(--spacing-lg);
+}
+
+.surah-list h3 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: var(--spacing-xl);
+}
+
+.surah-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.surah-item {
+    display: flex;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.surah-item:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.surah-number {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.surah-info {
+    flex: 1;
+}
+
+.surah-info h4 {
+    margin: 0 0 var(--spacing-xs) 0;
+    color: var(--text-primary);
+}
+
+.arabic-name {
+    font-family: var(--font-arabic);
+    font-size: 1.25rem;
+    color: var(--primary);
+    margin: 0 0 var(--spacing-xs) 0;
+}
+
+.surah-meta {
+    font-size: 0.875rem;
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+/* Surah Content */
+.surah-content {
+    padding: var(--spacing-lg);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.surah-header-info {
+    text-align: center;
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+.surah-title {
+    margin-top: var(--spacing-lg);
+}
+
+.surah-title h2 {
+    margin: 0 0 var(--spacing-sm) 0;
+    font-size: 2rem;
+    color: var(--primary);
+}
+
+.arabic-name-large {
+    font-family: var(--font-arabic);
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin: var(--spacing-md) 0;
+}
+
+.surah-subtitle {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Bismillah */
+.bismillah {
+    text-align: center;
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+    background: linear-gradient(135deg, var(--emerald-50) 0%, var(--background) 100%);
+}
+
+[data-theme="dark"] .bismillah {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, var(--surface) 100%);
+}
+
+.bismillah .arabic-text {
+    font-family: var(--font-arabic);
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.bismillah .translation-text {
+    color: var(--text-secondary);
+    font-style: italic;
+    margin: 0;
+}
+
+/* Ayahs */
+.ayahs-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.ayah-item {
+    display: flex;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary);
+    transition: all var(--transition-base);
+}
+
+.ayah-item:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateX(4px);
+}
+
+.ayah-number-badge {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.ayah-content {
+    flex: 1;
+}
+
+.ayah-arabic {
+    font-family: var(--font-arabic);
+    font-size: 1.75rem;
+    line-height: 2.5;
+    color: var(--text-primary);
+    text-align: right;
+    direction: rtl;
+    margin-bottom: var(--spacing-lg);
+}
+
+.ayah-translation {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Font Sizes */
+.font-sm .ayah-arabic {
+    font-size: 1.5rem;
+}
+
+.font-md .ayah-arabic {
+    font-size: 1.75rem;
+}
+
+.font-lg .ayah-arabic {
+    font-size: 2rem;
+}
+
+.font-xl .ayah-arabic {
+    font-size: 2.5rem;
+}
+
+.font-sm .ayah-translation {
+    font-size: 0.875rem;
+}
+
+.font-md .ayah-translation {
+    font-size: 1rem;
+}
+
+.font-lg .ayah-translation {
+    font-size: 1.125rem;
+}
+
+.font-xl .ayah-translation {
+    font-size: 1.25rem;
+}
+
+/* Loading */
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .quran-header {
+        top: 0;
+    }
+
+    .surah-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .arabic-name-large {
+        font-size: 2rem;
+    }
+
+    .ayah-arabic {
+        font-size: 1.5rem;
+    }
+
+    .bismillah .arabic-text {
+        font-size: 1.5rem;
+    }
+}

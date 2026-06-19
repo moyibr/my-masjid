@@ -1,0 +1,198 @@
+.donate-page {
+    min-height: 100vh;
+    padding: var(--spacing-xl) 0;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, var(--background) 100%);
+}
+
+.donate-header {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.donate-icon {
+    color: var(--error);
+    margin-bottom: var(--spacing-md);
+}
+
+.donate-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+    background: linear-gradient(135deg, var(--error) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.donate-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-2xl);
+    align-items: start;
+}
+
+/* Donation Form */
+.donate-form-card {
+    position: sticky;
+    top: 100px;
+}
+
+.donate-form-card h2 {
+    margin-bottom: var(--spacing-lg);
+    color: var(--text-primary);
+}
+
+.amount-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.amount-btn {
+    padding: 1rem;
+    border: 2px solid var(--border);
+    background: var(--surface);
+    color: var(--text-secondary);
+    border-radius: var(--radius-lg);
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.amount-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.amount-btn.active {
+    background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent-dark) 100%);
+    color: white;
+    border-color: var(--accent);
+}
+
+.custom-amount-input {
+    position: relative;
+    margin-bottom: var(--spacing-lg);
+}
+
+.currency-symbol {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.custom-amount-input .input {
+    padding-left: 2.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.donation-note {
+    margin-top: var(--spacing-lg);
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-tertiary);
+}
+
+/* Impact Section */
+.impact-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.impact-card {
+    text-align: center;
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, var(--surface) 0%, var(--emerald-50) 100%);
+}
+
+[data-theme="dark"] .impact-card {
+    background: linear-gradient(135deg, var(--surface) 0%, rgba(16, 185, 129, 0.1) 100%);
+}
+
+.impact-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: var(--primary);
+    color: white;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--spacing-md);
+}
+
+.impact-card h3 {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.impact-card p {
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin: 0;
+}
+
+.info-card {
+    padding: var(--spacing-xl);
+}
+
+.info-card h3 {
+    color: var(--primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.impact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.impact-list li {
+    padding: var(--spacing-sm) 0;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.impact-list li:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 1024px) {
+    .donate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .donate-form-card {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .amount-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .donate-header h1 {
+        font-size: 2rem;
+    }
+}

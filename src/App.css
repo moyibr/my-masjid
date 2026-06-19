@@ -1,0 +1,21 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 70px;
+  /* Height of navbar */
+  padding-bottom: 80px;
+  /* Height of bottom nav on mobile */
+  transition: background-color var(--transition-base);
+}
+
+@media (min-width: 769px) {
+  .main-content {
+    padding-bottom: var(--spacing-xl);
+  }
+}
